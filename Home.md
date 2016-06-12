@@ -4,4 +4,4 @@ If you're interested in helping out in documenting what's needed to support Azur
 
 ### Contents
 
-**[Running your site as an App Service](../Running-your-site-as-an-App-Service)**
+**[Running your site as an App Service](https://github.com/qwoz/Akka.NET-on-Azure/wiki/Running-your-site-as-an-App-Service)**
