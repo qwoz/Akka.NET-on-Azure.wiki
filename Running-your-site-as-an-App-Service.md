@@ -6,7 +6,7 @@ This involves configuring the setting `DisallowOverlappingRotation` on your Appl
 
 > The DisallowOverlappingRotation property specifies whether or not the World Wide Web Publishing Service (WWW Service) should start up another worker process to replace the existing worker process while it is shutting down. The value of this property should be set to true if the worker process loads any application code that does not support multi-instance.
 
-### Steps:
+### Steps to do this manually:
 
 1. Navigate to your Site (or specific slot if testing in a slot) within the new Azure Portal.
 2. Click on "Tools" in the header of the app
