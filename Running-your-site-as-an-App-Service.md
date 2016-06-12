@@ -1,6 +1,12 @@
-Application pool recycling will cause issues when running as an App Service (Web App). A [Stack Overflow post](http://stackoverflow.com/questions/27421024/disable-pool-recycling-on-azure-websites) describes what to do. 
+Application pool recycling will cause issues when running as an App Service (Web App). A [Stack Overflow post](http://stackoverflow.com/questions/27421024/disable-pool-recycling-on-azure-websites) describes what to do. I've translated this into a step-by-step guide below.
 
-## Step-by-step disabling of recycling
+## Disabling of recycling
+
+This involves configuring the setting `DisallowOverlappingRotation` to `true`. From the [MSDN article](https://msdn.microsoft.com/en-us/library/ms525069(v=vs.90).aspx):
+
+> The DisallowOverlappingRotation property specifies whether or not the World Wide Web Publishing Service (WWW Service) should start up another worker process to replace the existing worker process while it is shutting down. The value of this property should be set to true if the worker process loads any application code that does not support multi-instance.
+
+### Steps:
 
 1. Navigate to your Site (or specific slot if testing in a slot) within the new Azure Portal.
 2. Click on "Tools" in the header of the app
