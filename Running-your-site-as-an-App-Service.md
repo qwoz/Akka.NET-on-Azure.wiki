@@ -2,7 +2,7 @@ Application pool recycling will cause issues when running as an App Service (Web
 
 ## Disabling of recycling
 
-This involves configuring the setting `DisallowOverlappingRotation` to `true`. From the [MSDN article](https://msdn.microsoft.com/en-us/library/ms525069(v=vs.90).aspx):
+This involves configuring the setting `DisallowOverlappingRotation` on your Application Pool to `true`. From the [MSDN article](https://msdn.microsoft.com/en-us/library/ms525069(v=vs.90).aspx):
 
 > The DisallowOverlappingRotation property specifies whether or not the World Wide Web Publishing Service (WWW Service) should start up another worker process to replace the existing worker process while it is shutting down. The value of this property should be set to true if the worker process loads any application code that does not support multi-instance.
 
