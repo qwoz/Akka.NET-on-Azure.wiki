@@ -1,5 +1,3 @@
-## Running your site as an App Service
-
 Application pool recycling will cause issues when running as an App Service (Web App). A [Stack Overflow post](http://stackoverflow.com/questions/27421024/disable-pool-recycling-on-azure-websites) describes what to do. In a nutshell:
 
 1. Navigate to your Site (or specific slot if testing in a slot) within the new Azure Portal.
