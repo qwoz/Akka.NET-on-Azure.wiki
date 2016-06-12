@@ -2,4 +2,6 @@ This wiki attempts to document various kinds of configurations, settings, etc. f
 
 If you're interested in helping out in documenting what's needed to support Azure, please let me know and I'll add you as a contributor to the wiki.
 
+### Contents
+
 **[Running your site as an App Service](../Running-your-site-as-an-App-Service)**
